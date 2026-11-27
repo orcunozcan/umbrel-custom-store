@@ -1,0 +1,13 @@
+version: "3.7"
+
+services:
+  agent:
+    image: henrygd/beszel-agent:latest
+    container_name: custom-beszel-agent_agent_1
+    restart: on-failure
+    network_mode: host
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - ${APP_DATA_DIR}/agent_data:/var/lib/beszel-agent
+    environment:
+      LISTEN: "45876"
