@@ -1,6 +1,12 @@
 version: "3.7"
 
 services:
+  app_proxy:
+    environment:
+      APP_HOST: custom-beszel-agent_agent_1
+      APP_PORT: 45876
+    container_name: custom-beszel-agent_app_proxy_1
+
   agent:
     image: henrygd/beszel-agent:latest
     container_name: custom-beszel-agent_agent_1
