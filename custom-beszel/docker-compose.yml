@@ -28,6 +28,4 @@ services:
       - ${APP_DATA_DIR}/agent_data:/var/lib/beszel-agent
     environment:
       LISTEN: /beszel_socket/beszel.sock
-      KEY: "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAo0PSxPEyEtqXuWsRH1wVGU2DGD3ip4FN2yUDfdb+F5"
-      TOKEN: "8734-6f663b94e-d9-ed9f50f9757"
       HUB_URL: http://localhost:8090
