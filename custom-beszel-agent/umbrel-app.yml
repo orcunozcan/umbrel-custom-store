@@ -1,0 +1,21 @@
+manifestVersion: 1.1
+id: custom-beszel-agent
+category: networking
+name: Beszel Agent
+version: "0.21.2"
+tagline: Lightweight system and Docker monitoring agent
+description: >-
+  Collects CPU, memory, disk, network, and Docker container metrics
+  and streams them securely to your central Beszel Hub.
+developer: Henrygd
+website: https://beszel.dev
+dependencies: []
+repo: https://github.com/henrygd/beszel
+support: https://github.com/henrygd/beszel/issues
+port: 45876
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: ""
+icon: https://raw.githubusercontent.com/henrygd/beszel/main/internal/site/public/static/icon.svg
