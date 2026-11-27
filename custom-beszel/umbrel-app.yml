@@ -3,7 +3,7 @@ id: custom-beszel
 category: networking
 name: Beszel
 version: "0.21.2-3"
-icon: "https://raw.githubusercontent.com/henrygd/beszel/main/internal/site/public/static/icon.svg"
+icon: https://raw.githubusercontent.com/henrygd/beszel/main/internal/site/public/static/icon.svg
 tagline: Lightweight server resource monitoring hub
 description: >-
   Beszel is a lightweight server monitoring platform that includes Docker statistics,
