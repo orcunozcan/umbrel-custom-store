@@ -1,0 +1,21 @@
+manifestVersion: 1.1
+id: custom-beszel
+category: networking
+name: Beszel
+version: "0.21.2"
+tagline: Lightweight server resource monitoring hub
+description: >-
+  Beszel is a lightweight server monitoring platform that includes Docker statistics,
+  historical data, and alert functions. Includes both the Hub web UI and local Agent.
+developer: Henrygd
+website: https://beszel.dev
+dependencies: []
+repo: https://github.com/henrygd/beszel
+support: https://github.com/henrygd/beszel/issues
+port: 8090
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: ""
+icon: https://raw.githubusercontent.com/henrygd/beszel/main/internal/site/public/favicon.svg
