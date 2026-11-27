@@ -4,7 +4,7 @@ services:
   app_proxy:
     environment:
       APP_HOST: custom-beszel-agent_agent_1
-      APP_PORT: 4587
+      APP_PORT: 45876
     container_name: custom-beszel-agent_app_proxy_1
 
   agent:
@@ -16,4 +16,4 @@ services:
       - /var/run/docker.sock:/var/run/docker.sock:ro
       - ${APP_DATA_DIR}/agent_data:/var/lib/beszel-agent
     environment:
-      LISTEN: "4587"
+      LISTEN: "45876"
