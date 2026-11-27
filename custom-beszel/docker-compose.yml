@@ -1,0 +1,33 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: custom-beszel_hub_1
+      APP_PORT: 8090
+    container_name: custom-beszel_app_proxy_1
+
+  hub:
+    image: henrygd/beszel:latest
+    container_name: custom-beszel_hub_1
+    restart: on-failure
+    volumes:
+      - ${APP_DATA_DIR}/data:/beszel_data
+      - ${APP_DATA_DIR}/socket:/beszel_socket
+    environment:
+      - USER_CREATION=true
+
+  agent:
+    image: henrygd/beszel-agent:latest
+    container_name: custom-beszel_agent_1
+    restart: on-failure
+    network_mode: host
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - ${APP_DATA_DIR}/socket:/beszel_socket
+      - ${APP_DATA_DIR}/agent_data:/var/lib/beszel-agent
+    environment:
+      LISTEN: /beszel_socket/beszel.sock
+      KEY: ""
+      TOKEN: ""
+      HUB_URL: http://localhost:8090
