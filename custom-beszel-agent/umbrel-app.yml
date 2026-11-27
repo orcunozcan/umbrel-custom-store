@@ -12,7 +12,7 @@ website: https://beszel.dev
 dependencies: []
 repo: https://github.com/henrygd/beszel
 support: https://github.com/henrygd/beszel/issues
-port: 45876
+port: 4587
 gallery: []
 path: ""
 defaultUsername: ""
