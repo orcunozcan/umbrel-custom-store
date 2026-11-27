@@ -2,7 +2,7 @@ manifestVersion: 1.1
 id: custom-beszel-agent
 category: networking
 name: Beszel Agent
-version: "0.21.2"
+version: "0.21.2-1"
 tagline: Lightweight system and Docker monitoring agent
 description: >-
   Collects CPU, memory, disk, network, and Docker container metrics
