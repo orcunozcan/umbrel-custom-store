@@ -2,7 +2,7 @@ manifestVersion: 1.1
 id: custom-beszel
 category: networking
 name: Beszel
-version: "0.21.2-5"
+version: "0.21.2-6"
 icon: https://raw.githubusercontent.com/henrygd/beszel/main/internal/site/public/static/icon.svg
 tagline: Lightweight server resource monitoring hub
 description: >-
